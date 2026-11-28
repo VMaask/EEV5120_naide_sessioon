@@ -1,5 +1,6 @@
 /*
 * Nimetus: Näidisprogramm
+* Kirjeldus: Praktikumi programmeerimise näide
 * Autor: Vahur Maask
 * Kuupäev: 28.11.2026
 */
